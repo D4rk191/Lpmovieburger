@@ -1,0 +1,94 @@
+
+<!-- index.html - Landing Page Movie Burger con Bootstrap -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page - Movie Burger</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- HERO / SECCIÓN PRINCIPAL EN 2 COLUMNAS -->
+<section class="container py-5 hero-section">
+    <div class="row align-items-center">
+        <!-- Texto -->
+        <div class="col-md-6 text-light hero-text">
+            <h1 class="display-4 fw-bold mb-3">Las Mejores Hamburguesas de la Ciudad</h1>
+            <p class="lead mb-4">Ingredientes frescos, sabor único y recetas hechas con pasión. Vive la experiencia de Movie Burger.</p>
+            <form class="mt-3">
+    <div class="mb-2">
+        Nombre:
+        <input type="text" class="form-control" placeholder="Tu nombre" required>
+    </div>
+    <div class="mb-2">
+        Email:
+        <input type="email" class="form-control" placeholder="tucorreo@example.com" required>
+    </div>
+    <div class="mb-3">
+        Numero: 
+        <input type="tel" class="form-control" placeholder="Tu número" required>
+    </div>
+    <button type="submit" class="btn cta-btn w-100 py-2">Enviar
+        </div>
+
+        <!-- Imagen -->
+        <div class="col-md-6 text-center">
+            <img src="Logo2.png" alt="Hamburguesa" class="img-fluid hero-img">
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES EN TARJETAS -->
+<section class="container py-5">
+    <h2 class="text-center text-light mb-5">Nuestras Especialidades</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feature-card text-center p-4">
+                <i class="fas fa-hamburger fa-2x mb-3"></i>
+                <h4>Hamburguesas Artesanales</h4>
+                <p>Preparadas al momento con carne 100% de res y combinaciones únicas.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card text-center p-4">
+                <i class="fas fa-fire fa-2x mb-3"></i>
+                <h4>Parrilladas y Combos</h4>
+                <p>Combos completos con papas, bebidas y salsas caseras.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card text-center p-4">
+                <i class="fas fa-leaf fa-2x mb-3"></i>
+                <h4>Opciones Veggie</h4>
+                <p>Alternativas deliciosas para todos los gustos, sin perder el sabor.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER --> -->
+<footer class="text-center py-3 text-light footer">
+    © 2025 Movie Burger — Todos los derechos reservados
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,59 @@
+
+/* ===== style.css ===== */
+body {
+    background-color: #0c0c0c;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-section {
+    min-height: 90vh;
+}
+
+.hero-text h1 {
+    color: #ffcc00;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+.hero-text p {
+    color: #f2f2f2;
+}
+
+.cta-btn {
+    background-color: #ff0000;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #cc0000;
+}
+
+.hero-img {
+    filter: drop-shadow(0 0 20px #ff0000);
+}
+
+.feature-card {
+    background-color: #1a1a1a;
+    color: white;
+    border: 1px solid #ff0000;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff0000;
+}
+
+.feature-card i {
+    color: #ff0000;
+}
+
+.cta-final {
+    background: linear-gradient(180deg, #1a0000, #000000);
+}
+
+.footer {
+    border-top: 1px solid #ff0000;
+}
